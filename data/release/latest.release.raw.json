@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2768,
       "digest": "sha256:1614da5dfed8c1c3d4a95c809591488c38d5c458ea4c70ca5168788760f48b99",
-      "download_count": 316,
+      "download_count": 317,
       "created_at": "2025-12-25T11:17:38Z",
       "updated_at": "2025-12-25T11:17:39Z",
       "browser_download_url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_0.2.30_checksums.txt"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 65245,
       "digest": "sha256:b15a797f08d06f4ddd61f8d37bd7e479a78abd559f2376651e9d52b27a476b25",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2025-12-25T11:17:38Z",
       "updated_at": "2025-12-25T11:17:38Z",
       "browser_download_url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_Freebsd_arm64.tar.gz.sbom.json"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 65197,
       "digest": "sha256:19201bb164aefcd44615797a45b3a06bda825900c500d3f66e45569aef075676",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2025-12-25T11:17:38Z",
       "updated_at": "2025-12-25T11:17:38Z",
       "browser_download_url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_Freebsd_i386.tar.gz.sbom.json"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 66768,
       "digest": "sha256:6436b3b2a4482afba30209f8263b324900bf50251817aa1361941acdce45b1c9",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2025-12-25T11:17:38Z",
       "updated_at": "2025-12-25T11:17:38Z",
       "browser_download_url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_Freebsd_x86_64.tar.gz.sbom.json"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 2890407,
       "digest": "sha256:3653d0b1ebebae7cc93e96260d03a872698e3bc689f3162de31c758f25331311",
-      "download_count": 528,
+      "download_count": 529,
       "created_at": "2025-12-25T11:17:35Z",
       "updated_at": "2025-12-25T11:17:35Z",
       "browser_download_url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_Linux_arm64.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 3135552,
       "digest": "sha256:f4cb5b240853b53f67d7b789c9cf5969e794675c5c38aad2ed5ff2c065be4c19",
-      "download_count": 3949,
+      "download_count": 3950,
       "created_at": "2025-12-25T11:17:35Z",
       "updated_at": "2025-12-25T11:17:35Z",
       "browser_download_url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_Linux_x86_64.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 66670,
       "digest": "sha256:2289e478d0297cddf43005f567df84c6c7b75e565081fc80133640ab18069a88",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2025-12-25T11:17:38Z",
       "updated_at": "2025-12-25T11:17:38Z",
       "browser_download_url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_Linux_x86_64.tar.gz.sbom.json"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 2924393,
       "digest": "sha256:0d14e1a39dc3312bff3497bf2ec7097fb32327e6e9382ccb6f9601f3eede9ba9",
-      "download_count": 674,
+      "download_count": 677,
       "created_at": "2025-12-25T11:17:34Z",
       "updated_at": "2025-12-25T11:17:35Z",
       "browser_download_url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_Windows_arm64.zip"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 3109862,
       "digest": "sha256:985eacfc52ac65f7ee35c3a54b9c145606c6017dcc58f27b4583affaa029860d",
-      "download_count": 851,
+      "download_count": 854,
       "created_at": "2025-12-25T11:17:34Z",
       "updated_at": "2025-12-25T11:17:35Z",
       "browser_download_url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_Windows_i386.zip"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 3214009,
       "digest": "sha256:3f15bd8c7801fd2c5b10b86129e636bf1d39a1521229c285f01492c1145c21a1",
-      "download_count": 1253,
+      "download_count": 1256,
       "created_at": "2025-12-25T11:17:35Z",
       "updated_at": "2025-12-25T11:17:35Z",
       "browser_download_url": "https://github.com/abhimanyu003/sttr/releases/download/v0.2.30/sttr_Windows_x86_64.zip"
