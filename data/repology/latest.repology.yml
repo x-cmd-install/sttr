@@ -27,7 +27,7 @@
   binname: sttr
   visiblename: textproc/sttr
   version: 0.2.30
-  origversion: 0.2.30_10
+  origversion: 0.2.30_11
   status: newest
   summary: Quickly run various transformations on strings
   maintainers:
@@ -107,6 +107,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: sttr
+  visiblename: sttr
+  version: 0.2.30
+  origversion: null
+  status: newest
+  summary: Cross-platform cli tool to perform various operations on string
+  maintainers:
+    - donets.andre@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: sttr
   visiblename: sttr
   version: 0.2.30
